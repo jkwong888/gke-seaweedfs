@@ -1,0 +1,2 @@
+# Values for seaweedfs-operator.
+# Left empty as default node pool is untainted and will receive the pods by default.
